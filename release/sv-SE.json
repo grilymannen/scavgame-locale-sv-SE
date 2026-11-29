@@ -1,7 +1,7 @@
 {
     "name": "Svenska",
     "description": "Den inofficiella svenska översättningen av spelet, skapad av communityn. Du hittar fler communityöversättningar i språkrepot (se eftertexterna). Översättningarna har inte kvalitetsgranskats och kan innehålla fel eller vara inaktuella!",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "main": {
         "bandage": "Dressing",
         "bandagedsc": "A roll of dressing with a bandage, used to slow down bleeding, stabilize fractures and aid skin healing. Has no effect on muscle health.",
@@ -1659,6 +1659,8 @@
         "runsettimebetweenearthquakesdsc": "How long, on average, it will take for an earthquake to appear",
         "runsettemperatureoffset": "Ambient temperature offset",
         "runsettemperatureoffsetdsc": "How much warmer/colder should the environment be on average",
+        "runsetallowlayerendmovement": "Allow movement at layer end",
+        "runsetallowlayerendmovementdsc": "If true, you will be allowed full movement when reaching the bottom of a layer. This is recommended to keep off, because being able to grab all the loot that collects at the bottom is unbalanced.",
         "runsetlockpickprecision": "Lockpicking leniency",
         "runsetlockpickprecisiondsc": "How wide the precision angle is during lockpicking minigames",
         "runsetambientlight": "Ambient light",
@@ -1749,6 +1751,8 @@
         "gamesetclearerrecipesdsc": "If on, the recipe list will be given clearer colors to distinguish between craftable/uncraftable recipes",
         "gamesetinventoryuseleniency": "Inventory use leniency",
         "gamesetinventoryuseleniencydsc": "How much you need to wait after opening the inventory before you can use an item. Lower values will let you use items earlier",
+        "gamesetautocolorfavourite": "Auto-color favourited items",
+        "gamesetautocolorfavouritedsc": "If enabled, favourited items will automatically be colored yellow, similar to how the demo functions.",
         "gamesetskipintro": "Skip intro",
         "gamesetskipintrodsc": "Because you've seen the intro text one too many times...",
         "gamesetrpc": "Rich presence",
